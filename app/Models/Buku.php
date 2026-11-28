@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
+// Latihan Git - branch fitur-perbaikan-ui
 class Buku extends Model
 {
     protected $fillable = [
