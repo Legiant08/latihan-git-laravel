@@ -4,7 +4,7 @@ Aplikasi web Laravel untuk latihan manajemen versi dengan Git dan GitHub.
 ## Identitas Pembuat
 - Nama: ElgaLegianti
 - Email: elgalegianti@gmail.com
-- NIM: [Isi NIM Kamu]
+- NIM: 231011403052
 
 ## Cara Menjalankan Proyek
 1. Jalankan `composer install`
